@@ -7,6 +7,9 @@ summary: Everything you need to know about the Harper Reunion in Kilkenny,
 tags:
   - reunion-2027
   - events
+eleventyNavigation:
+  key: Reunion 2027
+  order: 2.5
 ---
 
 ## When is it going to be on?
